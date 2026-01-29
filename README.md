@@ -3,7 +3,8 @@
 using System;
 using System.Collections.Generic;
 
-namespace Atv4 {
+namespace Atv4 
+{
     public interface INotificavel
     {
         void EnviarMsg(string msg);
